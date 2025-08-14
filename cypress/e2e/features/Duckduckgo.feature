@@ -16,7 +16,9 @@ Feature: Search engine on the Duckduckgo website
     When I click on the search button on the Search Engine page
     Then the text "<expected_text>" should be visible on the result page on the Search Engine page
 
+  # O Examples funciona como uma tabela, onde a primeira linha é referente aos cabeçalhos da tabela
     Examples:
       | search_text | expected_text |
       | cypress     | cypress.io    |
       | javascript  | JavaScript    |
+      | typescript  | TypeScript    |
